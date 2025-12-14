@@ -1,0 +1,255 @@
+ /* ---- RESET ---- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Arial", sans-serif;
+}
+
+body {
+    background: #f5f7fa;
+    color: #333;
+}
+
+
+ .navbar {
+      position: fixed;
+      top: 0;            
+      left: 0;
+      right: 0;          
+      height: 60px;
+      background-color: rgb(240, 238, 238); 
+      color: darkgray;
+      display: flex;
+      align-items: center;
+      padding: 10px 20px;
+      z-index: 1000;     
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20 30px;  
+      
+    }
+.logo {
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  font-size: 1.3em;
+  color: #0078ff;
+}
+.logo img {
+  width: 30px;
+  margin-right: 10px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+.nav-links a {
+  text-decoration: none;
+  color: #0078ff;
+  font-weight: 500;
+}
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* ==== HERO ==== */
+header {
+  text-align: center;
+  background: linear-gradient(120deg, #2a92f2, #4fb1f7);
+  color: white;
+  padding: 100px 20px 160px;
+  position: relative;
+}
+
+.call-btn {
+  background-color: #00c853;
+  color: white;
+  padding: 18px 40px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.2em;
+  position: absolute;
+  bottom: -35px;
+  left: 50%;
+  transform: translateX(-50%);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+.call-btn:hover {
+  background-color: #00e676;
+}
+
+
+/* ---- SERVICES ---- */
+.services {
+    padding: 80px 40px;
+    text-align: center;
+}
+
+.services h2 {
+    color: #007bff;
+    font-size: 2rem;
+}
+
+.subtext {
+    margin-bottom: 40px;
+    color: #555;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.service-card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 25px;
+    text-align: center;
+}
+
+.service-card h3 {
+    margin-bottom: 10px;
+    color: #007bff;
+}
+
+/* ---- TARIFS ---- */
+.tarifs {
+    padding: 80px 40px;
+    text-align: center;
+    background: #f5f7fa;
+}
+
+.tarifs h2 {
+    font-size: 2rem;
+    color: #007bff;
+}
+
+.tarifs .subtext {
+    color: #555;
+    margin-bottom: 40px;
+}
+
+.tarifs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.tarif-card {
+    background: white;
+    border-radius: 15px;
+    padding: 30px 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.tarif-card:hover {
+    transform: translateY(-5px);
+}
+
+.tarif-card h3 {
+    color: #007bff;
+    margin-bottom: 10px;
+}
+
+.tarif-card .prix {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #00c853;
+    margin: 10px 0;
+}
+
+/* ---- ASSISTANCE ---- */
+.assistance {
+    background: #eef4ff;
+    padding: 70px 40px;
+    text-align: center;
+}
+
+.assist-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.assist-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 280px;
+}
+
+
+/* ---- CONTACT ---- */
+.contact {
+    padding: 80px 40px;
+    text-align: center;
+}
+
+.contact-form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+.contact-form button {
+    padding: 14px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+
+/* ---- FOOTER ---- */
+footer {
+    text-align: center;
+    background: #003f8c;
+    color: white;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+/* ==== RESPONSIVE ==== */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 10px 20px;
+  }
+  .hero {
+    padding: 80px 20px 140px;
+  }
+  .services, .etudiants, .assistance {
+    padding: 60px 20px;
+  }
+}
+
+.btn {
+  display: inline-block;
+  background: #0078ff;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 0.95em;
+  transition: 0.3s;
+}
